@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnswerSolver - AI Assistant</title>
+    <meta name="description" content="A beautiful AI chatbot powered by Gemini 3.1 Flash Lite Preview.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="api-key-modal" class="modal-overlay">
+        <div class="modal-content glass-panel">
+            <h2>Welcome to AnswerSolver</h2>
+            <p>Please enter your Gemini API Key to continue.</p>
+            <input type="password" id="api-key" placeholder="AIzaSy...">
+            <button id="save-key-btn" class="primary-btn">Start Chatting</button>
+            <p class="small-text">Your key is stored securely in your browser's local storage.</p>
+        </div>
+    </div>
+
+    <div class="app-container">
+        <header class="app-header glass-panel">
+            <h1>AnswerSolver AI</h1>
+            <button id="reset-key-btn" class="icon-btn" title="Update API Key">🔑</button>
+        </header>
+
+        <main id="chat-container" class="glass-panel">
+            <div id="messages" class="messages-area">
+                <div class="message bot-message">
+                    Hello! I'm your AI assistant powered by Gemini 3.1-Flash-Lite. How can I help you today?
+                </div>
+            </div>
+            
+            <div class="input-area">
+                <input type="text" id="message-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn" class="primary-btn send-btn" aria-label="Send Message">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </main>
+        <footer class="app-footer">
+            <p>Built by Arnesh</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
